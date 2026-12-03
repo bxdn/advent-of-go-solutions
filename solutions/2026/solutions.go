@@ -4,8 +4,9 @@ import (
 	"advent-of-go/utils"
 	"advent-of-go/solutions/2026/day1"
 	"advent-of-go/solutions/2026/day2"
+	"advent-of-go/solutions/2026/day3"
 )
 
 func Solutions() []utils.Solution {
-	return []utils.Solution{day1.Pt1(), day1.Pt2(), day2.Pt1(), day2.Pt2()}
+	return []utils.Solution{day1.Pt1(), day1.Pt2(), day2.Pt1(), day2.Pt2(), day3.Pt1(), day3.Pt2()}
 }
